@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+npm-debug.log
+.DS_Store
+coverage/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tgz
+# Optional: OS or editor-specific
+Thumbs.db
+*.iml
